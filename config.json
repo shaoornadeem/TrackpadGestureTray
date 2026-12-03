@@ -1,0 +1,243 @@
+{
+    "active_profile": "Default",
+    "profiles": {
+        "Default": {
+            "name": "Default (Multitasking & Gestures)",
+            "hotkey_slots": {
+                "ctrl+alt+shift+left": [
+                    "snap_left_half"
+                ],
+                "ctrl+alt+shift+right": [
+                    "snap_right_half"
+                ],
+                "ctrl+alt+shift+up": [
+                    "maximize_window"
+                ],
+                "ctrl+alt+shift+down": [
+                    "minimize_window"
+                ],
+                "ctrl+alt+shift+c": [
+                    "center_window"
+                ],
+                "ctrl+alt+shift+t": [
+                    "toggle_topmost"
+                ],
+                "ctrl+alt+shift+s": [
+                    "stash_toggle"
+                ],
+                "ctrl+alt+shift+n": [
+                    "move_next_monitor"
+                ],
+                "ctrl+alt+shift+p": [
+                    "move_prev_monitor"
+                ],
+                "ctrl+alt+shift+m": [
+                    "middle_click"
+                ],
+                "ctrl+alt+shift+w": [
+                    "close_window"
+                ],
+                "ctrl+alt+shift+f": [
+                    "toggle_fullscreen"
+                ],
+                "ctrl+alt+shift+page up": [
+                    "volume_up"
+                ],
+                "ctrl+alt+shift+page down": [
+                    "volume_down"
+                ],
+                "ctrl+alt+shift+home": [
+                    "volume_mute"
+                ],
+                "ctrl+alt+shift+l": [
+                    "lock_workstation"
+                ],
+                "ctrl+alt+shift+e": [
+                    "emoji_panel"
+                ],
+                "ctrl+alt+shift+k": [
+                    "task_manager"
+                ],
+                "ctrl+alt+shift+o": [
+                    "snipping_tool"
+                ],
+                "ctrl+alt+shift+space": [
+                    "throw_to_pointer"
+                ]
+            },
+            "enabled_actions": {
+                "snap_left_half": true,
+                "snap_right_half": true,
+                "snap_top_half": true,
+                "snap_bottom_half": true,
+                "snap_top_left": true,
+                "snap_top_right": true,
+                "snap_bottom_left": true,
+                "snap_bottom_right": true,
+                "snap_left_third": true,
+                "snap_center_third": true,
+                "snap_right_third": true,
+                "snap_left_two_thirds": true,
+                "snap_right_two_thirds": true,
+                "center_window": true,
+                "maximize_window": true,
+                "minimize_window": true,
+                "restore_window": true,
+                "move_next_monitor": true,
+                "move_prev_monitor": true,
+                "throw_to_pointer": true,
+                "stash_toggle": true,
+                "toggle_topmost": true,
+                "volume_up": true,
+                "volume_down": true,
+                "volume_mute": true,
+                "brightness_up": true,
+                "brightness_down": true,
+                "middle_click": true,
+                "close_window": true,
+                "toggle_fullscreen": true,
+                "lock_workstation": true,
+                "snipping_tool": true,
+                "emoji_panel": true,
+                "task_manager": true
+            },
+            "super_modifier": "alt",
+            "drag_helper_enabled": true,
+            "drag_to_edge_enabled": true,
+            "cycle_repeating_snaps": true,
+            "snap_cycle_timeout_ms": 2200,
+            "show_footprint_preview": true,
+            "show_cursor_tooltip": true,
+            "show_hud_toast": true,
+            "toast_duration_ms": 1400,
+            "target_window_mode": "active",
+            "footprint_color": "#38bdf8",
+            "footprint_opacity": 0.45,
+            "gap_pixels": 6,
+            "titlebar_gesture_enabled": true,
+            "titlebar_gesture_threshold": 0.06,
+            "titlebar_pinch_enabled": false,
+            "titlebar_cooldown_ms": 50
+        },
+        "Productivity / Ultrawide": {
+            "name": "Productivity / Ultrawide",
+            "hotkey_slots": {
+                "ctrl+alt+shift+left": [
+                    "snap_left_half"
+                ],
+                "ctrl+alt+shift+right": [
+                    "snap_right_half"
+                ],
+                "ctrl+alt+shift+up": [
+                    "maximize_window"
+                ],
+                "ctrl+alt+shift+down": [
+                    "minimize_window"
+                ],
+                "ctrl+alt+shift+c": [
+                    "center_window"
+                ],
+                "ctrl+alt+shift+t": [
+                    "toggle_topmost"
+                ],
+                "ctrl+alt+shift+s": [
+                    "stash_toggle"
+                ],
+                "ctrl+alt+shift+n": [
+                    "move_next_monitor"
+                ],
+                "ctrl+alt+shift+p": [
+                    "move_prev_monitor"
+                ],
+                "ctrl+alt+shift+m": [
+                    "middle_click"
+                ],
+                "ctrl+alt+shift+w": [
+                    "close_window"
+                ],
+                "ctrl+alt+shift+f": [
+                    "toggle_fullscreen"
+                ],
+                "ctrl+alt+shift+page up": [
+                    "volume_up"
+                ],
+                "ctrl+alt+shift+page down": [
+                    "volume_down"
+                ],
+                "ctrl+alt+shift+home": [
+                    "volume_mute"
+                ],
+                "ctrl+alt+shift+l": [
+                    "lock_workstation"
+                ],
+                "ctrl+alt+shift+e": [
+                    "emoji_panel"
+                ],
+                "ctrl+alt+shift+k": [
+                    "task_manager"
+                ],
+                "ctrl+alt+shift+o": [
+                    "snipping_tool"
+                ],
+                "ctrl+alt+shift+space": [
+                    "throw_to_pointer"
+                ]
+            },
+            "enabled_actions": {
+                "snap_left_half": true,
+                "snap_right_half": true,
+                "snap_top_half": true,
+                "snap_bottom_half": true,
+                "snap_top_left": true,
+                "snap_top_right": true,
+                "snap_bottom_left": true,
+                "snap_bottom_right": true,
+                "snap_left_third": true,
+                "snap_center_third": true,
+                "snap_right_third": true,
+                "snap_left_two_thirds": true,
+                "snap_right_two_thirds": true,
+                "center_window": true,
+                "maximize_window": true,
+                "minimize_window": true,
+                "restore_window": true,
+                "move_next_monitor": true,
+                "move_prev_monitor": true,
+                "throw_to_pointer": true,
+                "stash_toggle": true,
+                "toggle_topmost": true,
+                "volume_up": true,
+                "volume_down": true,
+                "volume_mute": true,
+                "brightness_up": true,
+                "brightness_down": true,
+                "middle_click": true,
+                "close_window": true,
+                "toggle_fullscreen": true,
+                "lock_workstation": true,
+                "snipping_tool": true,
+                "emoji_panel": true,
+                "task_manager": true
+            },
+            "super_modifier": "alt",
+            "drag_helper_enabled": true,
+            "drag_to_edge_enabled": true,
+            "cycle_repeating_snaps": true,
+            "snap_cycle_timeout_ms": 2500,
+            "show_footprint_preview": true,
+            "show_cursor_tooltip": true,
+            "show_hud_toast": true,
+            "toast_duration_ms": 1200,
+            "target_window_mode": "active",
+            "footprint_color": "#a855f7",
+            "footprint_opacity": 0.5,
+            "gap_pixels": 8,
+            "titlebar_gesture_enabled": true,
+            "titlebar_gesture_threshold": 0.06,
+            "titlebar_pinch_enabled": false,
+            "titlebar_cooldown_ms": 300
+        }
+    },
+    "saved_window_layouts": {},
+    "run_on_startup": false
+}

@@ -1,0 +1,27 @@
+# Build & Distribution
+build/
+dist/
+distribution/
+*.exe
+
+# Local launchers & test output logs
+start_app.bat
+run_tests.bat
+*_out*.txt
+*_err.txt
+launch_out.txt
+titlebar_out.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
